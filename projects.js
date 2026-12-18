@@ -78,6 +78,7 @@ function ensureOverlayVisible() {
         overlay = document.createElement("div")
         overlay.className = "overlay"
         overlay.style.opacity = "0"
+        overlay.style.backgroundColor = "rgba(0, 0, 0, 0.5)"
         overlay.addEventListener("click", animateClose)
         box.appendChild(overlay)
     }
